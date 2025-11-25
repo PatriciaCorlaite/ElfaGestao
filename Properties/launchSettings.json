@@ -1,0 +1,14 @@
+﻿{
+  "profiles": {
+    "ElfaGestao": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "launchUrl": "Relatorios/Projetos",
+      "applicationUrl": "https://localhost:7012;http://localhost:5012",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}
